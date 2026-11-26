@@ -1,0 +1,7 @@
+@"
+__pycache__/
+*.pyc
+.env
+venv/
+saved_summary_model-20261104T120200Z-1-001/
+"@ | Set-Content .gitignore
